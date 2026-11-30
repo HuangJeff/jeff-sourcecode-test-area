@@ -15,6 +15,7 @@ public class Stars01 {
     */
     public Stars01(int stars) {
         System.out.println("This is Stars Math..." + stars);
+        
     }
 
 
