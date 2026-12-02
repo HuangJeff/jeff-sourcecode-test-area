@@ -14,10 +14,36 @@ public class Stars01 {
      * @param stars：三角星星的行數
     */
     public Stars01(int stars) {
+        int nums = stars;
         System.out.println("This is Stars Math..." + stars);
-        //若輸入偶數,將自動少ㄧ
+        //若輸入偶數,將自動少ㄧ行
+        /*if (stars % 2 == 0) {
+            nums = stars - 1;
+        }*/
+        this.printStars(nums);
     }
 
+    /**
+     * 列印 星星 的Method
+     * @param starNums : 行數
+     */
+    public void printStars(int starNums) {
+        for(int i = 1;i <= starNums; i++) {
+            if(i % 2 == 0)  continue;
+            // print 空格
+            int n = ((starNums - i) / 2);
+            while (n > 0) {
+                System.out.print(" ");
+                n--;
+            }
+            // print *
+            for(int j = i;j > 0;j--) {
+                System.out.print("*");
+            }
+            //換下一行
+            System.out.println();
+        }
+    }
 
 
     public static void main(String[] args) {
