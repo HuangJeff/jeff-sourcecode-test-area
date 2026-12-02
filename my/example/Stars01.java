@@ -36,7 +36,7 @@ public class Stars01 {
                 System.out.print(" ");
                 n--;
             }
-            // print *
+            // print * 符號
             for(int j = i;j > 0;j--) {
                 System.out.print("*");
             }
