@@ -24,13 +24,13 @@ nothing to commit, working tree clean
  這樣就會把GitHub上的新程式同步(更新Upload)到Codespaces(本機端)
 
  常用Git指令整理<br>
- 指令                       功能
- git sataus                 檢查目前狀態
- git fetch origin           檢查GitHub異動
- git log --oneline -5       查看最近5次提交
- git pull origin main       下載並合併最新程式
- git push origin main       上傳本機程式到GitHub
- =====================================================
+ 指令                       功能<br>
+ git sataus                 檢查目前狀態<br>
+ git fetch origin           檢查GitHub異動<br>
+ git log --oneline -5       查看最近5次提交<br>
+ git pull origin main       下載並合併最新程式<br>
+ git push origin main       上傳本機程式到GitHub<br>
+ =====================================================<br>
 步驟 1：將修改加入暫存區
 >> git add README.md
 步驟 2：建立版本紀錄
