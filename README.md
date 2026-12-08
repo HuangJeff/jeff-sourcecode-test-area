@@ -23,7 +23,7 @@ nothing to commit, working tree clean
 
  這樣就會把GitHub上的新程式同步(更新Upload)到Codespaces(本機端)
 
- 常用Git指令整理
+ 常用Git指令整理<br>
  指令                       功能
  git sataus                 檢查目前狀態
  git fetch origin           檢查GitHub異動
